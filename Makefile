@@ -6,7 +6,7 @@
 #    By: lnoval-j <lnoval-j@student.42barcelona.co  +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/03 10:50:15 by lnoval-j          #+#    #+#              #
-#    Updated: 2026/12/03 11:20:48 by lnoval-j         ###   ########.fr        #
+#    Updated: 2026/12/03 11:58:35 by lnoval-j         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -15,7 +15,8 @@ NAME	= push_swap
 LIBFT   = libft/libft.a
 
 SRCS	= main.c \
-		  parse_flags.c
+		  parse_flags.c \
+		  parse_numbers.c
 
 OBJS	= $(SRCS:.c=.o)
 
