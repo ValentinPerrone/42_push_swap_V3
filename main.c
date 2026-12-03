@@ -6,7 +6,7 @@
 /*   By: lnoval-j <lnoval-j@student.42barcelona.co  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 10:14:04 by lnoval-j          #+#    #+#             */
-/*   Updated: 2026/12/03 10:46:30 by lnoval-j         ###   ########.fr       */
+/*   Updated: 2026/12/03 11:21:22 by lnoval-j         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,7 +15,7 @@
 int	main(int argc, char **argv)
 {
 	t_config	cfg;
-        int		i;
+	int			i;
 
 	if (argc < 2)
 		return (0);

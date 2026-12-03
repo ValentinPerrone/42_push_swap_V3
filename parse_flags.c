@@ -6,15 +6,17 @@
 /*   By: lnoval-j <lnoval-j@student.42barcelona.co  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 10:21:28 by lnoval-j          #+#    #+#             */
-/*   Updated: 2026/12/03 10:45:29 by lnoval-j         ###   ########.fr       */
+/*   Updated: 2026/12/03 10:49:51 by lnoval-j         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "push_swap.h"
 
 int	parse_flags(int argc, char **argv, t_config *cfg)
 {
 	int	i;
 
-	cfg->strategy = 0;
+	cfg->strategy = ADAPTIVE;
 	cfg->bench = 0;
 	i = 1;
 	while (i < argc && argv[i][0] == '-' && argv[i][1] == '-')
