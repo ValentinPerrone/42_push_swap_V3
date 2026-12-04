@@ -6,7 +6,7 @@
 /*   By: vaperron <vaperron@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 10:19:36 by lnoval-j          #+#    #+#             */
-/*   Updated: 2026/12/04 01:20:54 by vaperron         ###   ########.fr       */
+/*   Updated: 2026/12/04 10:26:45 by lnoval-j         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -40,5 +40,6 @@ int		has_duplicates(int *nums, int size);
 char	**single_arg_check(char *arg);
 t_list	*parser(char **argv, int i);
 void	del(void *content);
+void    free_split(char **split);
 
 #endif

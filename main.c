@@ -6,7 +6,7 @@
 /*   By: vaperron <vaperron@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 10:14:04 by lnoval-j          #+#    #+#             */
-/*   Updated: 2026/12/04 01:22:16 by vaperron         ###   ########.fr       */
+/*   Updated: 2026/12/04 10:36:10 by lnoval-j         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,7 +29,7 @@ int	main(int argc, char **argv)
 		head = parser(argv, i);
 	else
 		head = parser(split_args, 0);
-	free(split_args);
+	free_split(split_args);
 	if (head == NULL)
 		return (1);
 	ft_lstiter(head, test);

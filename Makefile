@@ -6,7 +6,7 @@
 #    By: vaperron <vaperron@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/03 10:50:15 by lnoval-j          #+#    #+#              #
-#    Updated: 2026/12/03 18:49:32 by vaperron         ###   ########.fr        #
+#    Updated: 2026/12/04 09:56:23 by lnoval-j         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -17,7 +17,10 @@ LIBFT   = libft/libft.a
 SRCS	= main.c \
 		  parse_flags.c \
 		  parse_numbers.c\
-		  single_arg_check.c
+		  single_arg_check.c \
+		  parser.c \
+		  del.c \
+		  test.c
 
 OBJS	= $(SRCS:.c=.o)
 
