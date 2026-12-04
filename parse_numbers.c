@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   parse_numbers.c                                    :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: lnoval-j <lnoval-j@student.42barcelona.co  +#+  +:+       +#+        */
+/*   By: vaperron <vaperron@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 11:21:39 by lnoval-j          #+#    #+#             */
-/*   Updated: 2026/12/03 12:02:03 by lnoval-j         ###   ########.fr       */
+/*   Updated: 2026/12/03 23:51:55 by vaperron         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,7 +30,7 @@ int	is_valid_number(char *str)
 	return (1);
 }
 
-int	str_to_int(char *str, int *out)
+int	str_to_int(char *str, int *out, int j)
 {
 	long	res;
 	int		sign;
@@ -49,11 +49,11 @@ int	str_to_int(char *str, int *out)
 	{
 		res = res * 10 + (str[i] - '0');
 		if (res * sign > INT_MAX || res * sign < INT_MIN)
-			return (0);
+			return (1);
 		i++;
 	}
-	*out = res * sign;
-	return (1);
+	out[j] = res * sign;
+	return (0);
 }
 
 int	has_duplicates(int *nums, int size)

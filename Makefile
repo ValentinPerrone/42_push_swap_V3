@@ -3,10 +3,10 @@
 #                                                         :::      ::::::::    #
 #    Makefile                                           :+:      :+:    :+:    #
 #                                                     +:+ +:+         +:+      #
-#    By: lnoval-j <lnoval-j@student.42barcelona.co  +#+  +:+       +#+         #
+#    By: vaperron <vaperron@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/03 10:50:15 by lnoval-j          #+#    #+#              #
-#    Updated: 2026/12/03 11:58:35 by lnoval-j         ###   ########.fr        #
+#    Updated: 2026/12/03 18:49:32 by vaperron         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -16,7 +16,8 @@ LIBFT   = libft/libft.a
 
 SRCS	= main.c \
 		  parse_flags.c \
-		  parse_numbers.c
+		  parse_numbers.c\
+		  single_arg_check.c
 
 OBJS	= $(SRCS:.c=.o)
 
