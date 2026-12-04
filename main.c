@@ -6,7 +6,7 @@
 /*   By: vaperron <vaperron@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 10:14:04 by lnoval-j          #+#    #+#             */
-/*   Updated: 2026/12/04 00:39:58 by vaperron         ###   ########.fr       */
+/*   Updated: 2026/12/04 01:22:16 by vaperron         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,4 +36,3 @@ int	main(int argc, char **argv)
 	ft_lstclear(&head, del);
 	return (0);
 }
-

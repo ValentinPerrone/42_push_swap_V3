@@ -6,7 +6,7 @@
 /*   By: vaperron <vaperron@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/04 00:25:37 by vaperron          #+#    #+#             */
-/*   Updated: 2026/12/04 00:25:54 by vaperron         ###   ########.fr       */
+/*   Updated: 2026/12/04 01:23:32 by vaperron         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,5 +15,5 @@
 void	del(void *content)
 {
 	free(content);
-	return;
+	return ;
 }

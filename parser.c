@@ -6,7 +6,7 @@
 /*   By: vaperron <vaperron@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 19:13:31 by vaperron          #+#    #+#             */
-/*   Updated: 2026/12/04 01:15:11 by vaperron         ###   ########.fr       */
+/*   Updated: 2026/12/04 01:21:31 by vaperron         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -48,7 +48,7 @@ static int	*stoi_loop(char **argv, int i)
 	return (info);
 }
 
-static int *pointer_creator(int val)
+static int	*pointer_creator(int val)
 {
 	int	*ptr;
 
@@ -64,7 +64,7 @@ t_list	*parser(char **argv, int i)
 	t_list	*head;
 	t_list	*node;
 	int		*ints;
-	
+
 	head = NULL;
 	ints = stoi_loop(argv, i);
 	if (ints == NULL)
@@ -74,10 +74,10 @@ t_list	*parser(char **argv, int i)
 	{
 		node = ft_lstnew(pointer_creator(ints[i]));
 		ft_lstadd_back(&head, node);
-		if(node == NULL)
+		if (node == NULL)
 		{
 			ft_lstclear(&head, del);
-			return(NULL);
+			return (NULL);
 		}
 		i++;
 	}
