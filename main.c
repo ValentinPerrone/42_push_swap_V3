@@ -6,7 +6,7 @@
 /*   By: vaperron <vaperron@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 10:14:04 by lnoval-j          #+#    #+#             */
-/*   Updated: 2026/12/04 10:36:10 by lnoval-j         ###   ########.fr       */
+/*   Updated: 2026/12/07 16:31:14 by lnoval-j         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,9 +22,11 @@ int	main(int argc, char **argv)
 	char		**split_args;
 
 	if (argc < 2)
-		return (1);
+		return (0);
 	i = parse_flags(argc, argv, &cfg);
 	split_args = single_arg_check(argv[i]);
+	if (split_args != NULL && invalid_split(split_args, argv, i))
+		return (1);
 	if (split_args == NULL)
 		head = parser(argv, i);
 	else

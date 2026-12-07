@@ -6,7 +6,7 @@
 /*   By: vaperron <vaperron@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 19:13:31 by vaperron          #+#    #+#             */
-/*   Updated: 2026/12/04 10:18:50 by lnoval-j         ###   ########.fr       */
+/*   Updated: 2026/12/07 16:16:36 by lnoval-j         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,30 +19,38 @@ static void	error_manager(int *info)
 	write(2, "Error\n", 6);
 }
 
-static int	*stoi_loop(char **argv, int i, int *size)
+static int	fill_numbers(char **argv, int i, int *info)
 {
-	int	*info;
 	int	j;
 	int	err_chk;
 
-	*size = 0;
-	j = 0;
 	err_chk = 0;
+	j = 0;
+	while (argv[i])
+	{
+		err_chk = str_to_int(argv[i], info, j);
+		if (is_valid_number(argv[i]) == 0 || err_chk == 1)
+			return (0);
+		i++;
+		j++;
+	}
+	return (1);
+}
+
+static int	*stoi_loop(char **argv, int i, int *size)
+{
+	int	*info;
+
+	*size = 0;
 	while (argv[*size + i])
 		(*size)++;
 	info = malloc((*size) * sizeof(int));
 	if (!info)
 		return (NULL);
-	while (argv[i])
+	if (fill_numbers(argv, i, info) == 0)
 	{
-		err_chk = str_to_int(argv[i], info, j);
-		if (is_valid_number(argv[i]) == 0 || err_chk == 1)
-		{
-			error_manager(info);
-			return (NULL);
-		}
-		i++;
-		j++;
+		error_manager(info);
+		return (NULL);
 	}
 	if (has_duplicates(info, *size) == 1)
 	{

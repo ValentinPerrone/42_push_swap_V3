@@ -6,7 +6,7 @@
 /*   By: vaperron <vaperron@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 10:19:36 by lnoval-j          #+#    #+#             */
-/*   Updated: 2026/12/07 15:49:22 by lnoval-j         ###   ########.fr       */
+/*   Updated: 2026/12/07 16:31:55 by lnoval-j         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -41,5 +41,6 @@ char	**single_arg_check(char *arg);
 t_list	*parser(char **argv, int i);
 void	del(void *content);
 void	free_split(char **split);
+int	invalid_split(char **split_args, char **argv, int i);
 
 #endif
