@@ -6,7 +6,7 @@
 /*   By: vaperron <vaperron@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 10:19:36 by lnoval-j          #+#    #+#             */
-/*   Updated: 2026/12/07 16:31:55 by lnoval-j         ###   ########.fr       */
+/*   Updated: 2026/12/07 17:10:15 by lnoval-j         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,6 +33,37 @@ typedef struct s_config
 	int	bench;
 }	t_config;
 
+typedef struct s_node
+{
+	int				value;
+	int				index;
+	struct s_node	*next;
+}	t_node;
+
+typedef struct s_data
+{
+	t_node	*a;
+	t_node	*b;
+	int		size_a;
+	int		size_b;
+	int		ops[11];
+}	t_data;
+
+typedef enum e_op
+{
+	OP_SA,
+	OP_SB,
+	OP_SS,
+	OP_PA,
+	OP_PB,
+	OP_RA,
+	OP_RB,
+	OP_RR,
+	OP_RRA,
+	OP_RRB,
+	OP_RRR
+}	t_op;
+
 int		parse_flags(int argc, char **argv, t_config *cfg);
 int		is_valid_number(char *str);
 int		str_to_int(char *str, int *out, int j);
@@ -41,6 +72,6 @@ char	**single_arg_check(char *arg);
 t_list	*parser(char **argv, int i);
 void	del(void *content);
 void	free_split(char **split);
-int	invalid_split(char **split_args, char **argv, int i);
+int		invalid_split(char **split_args, char **argv, int i);
 
 #endif
