@@ -6,11 +6,37 @@
 /*   By: vaperron <vaperron@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 19:13:31 by vaperron          #+#    #+#             */
-/*   Updated: 2026/12/07 16:16:36 by lnoval-j         ###   ########.fr       */
+/*   Updated: 2026/12/07 17:52:45 by lnoval-j         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
+
+static int	build_stack(t_data *data, int *ints, int size)
+{
+	t_node	*node;
+	t_node	*last;
+	int		k;
+
+	k = 0;
+	last = NULL;
+	while (k < size)
+	{
+		node = new_node(ints[k]);
+		if (node == NULL)
+		{
+			free_stack(&data->a);
+			return (0);
+		}
+		if (data->a == NULL)
+			data->a = node;
+		else
+			last->next = node;
+		last = node;
+		k++;
+	}
+	return (1);
+}
 
 static void	error_manager(int *info)
 {
@@ -60,40 +86,20 @@ static int	*stoi_loop(char **argv, int i, int *size)
 	return (info);
 }
 
-static int	*pointer_creator(int val)
+int	parser(char **argv, int i, t_data *data)
 {
-	int	*ptr;
-
-	ptr = malloc(sizeof(int));
-	if (!ptr)
-		return (NULL);
-	*ptr = val;
-	return (ptr);
-}
-
-t_list	*parser(char **argv, int i)
-{
-	t_list	*head;
-	t_list	*node;
 	int		size;
 	int		*ints;
 
-	head = NULL;
 	ints = stoi_loop(argv, i, &size);
 	if (ints == NULL)
-		return (NULL);
-	i = 0;
-	while (i < size)
+		return (0);
+	if (build_stack(data, ints, size) == 0)
 	{
-		node = ft_lstnew(pointer_creator(ints[i]));
-		ft_lstadd_back(&head, node);
-		if (node == NULL)
-		{
-			ft_lstclear(&head, del);
-			return (NULL);
-		}
-		i++;
+		free(ints);
+		return (0);
 	}
+	data->size_a = size;
 	free(ints);
-	return (head);
+	return (1);
 }

@@ -6,7 +6,7 @@
 /*   By: vaperron <vaperron@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 10:19:36 by lnoval-j          #+#    #+#             */
-/*   Updated: 2026/12/07 17:24:13 by lnoval-j         ###   ########.fr       */
+/*   Updated: 2026/12/07 17:51:44 by lnoval-j         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -69,11 +69,11 @@ int		is_valid_number(char *str);
 int		str_to_int(char *str, int *out, int j);
 int		has_duplicates(int *nums, int size);
 char	**single_arg_check(char *arg);
-t_list	*parser(char **argv, int i);
-void	del(void *content);
+int		parser(char **argv, int i, t_data *data);
 void	free_split(char **split);
 int		invalid_split(char **split_args, char **argv, int i);
 t_node	*new_node(int value);
 void	free_stack(t_node **stack);
+void	print_stack(t_node *stack);
 
 #endif

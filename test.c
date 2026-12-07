@@ -6,17 +6,20 @@
 /*   By: vaperron <vaperron@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/04 00:26:39 by vaperron          #+#    #+#             */
-/*   Updated: 2026/12/04 01:23:56 by vaperron         ###   ########.fr       */
+/*   Updated: 2026/12/07 17:52:14 by lnoval-j         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <stdio.h>
+#include "push_swap.h"
 
 // este fichero es temporario y solo para comprobar 
 // que las listas se crean correctamente
-void	test(void *content)
+void	print_stack(t_node *stack)
 {
-	if (!content)
-		return ;
-	printf("%d, ", *(int *)content);
+	while (stack != NULL)
+	{
+		printf("%d (idx %d)\n", stack->value, stack->index);
+		stack = stack->next;
+	}
 }
