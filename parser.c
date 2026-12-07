@@ -6,7 +6,7 @@
 /*   By: vaperron <vaperron@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 19:13:31 by vaperron          #+#    #+#             */
-/*   Updated: 2026/12/07 17:52:45 by lnoval-j         ###   ########.fr       */
+/*   Updated: 2026/12/07 18:46:47 by lnoval-j         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -100,6 +100,7 @@ int	parser(char **argv, int i, t_data *data)
 		return (0);
 	}
 	data->size_a = size;
+	assign_index(data->a, ints, size);
 	free(ints);
 	return (1);
 }
