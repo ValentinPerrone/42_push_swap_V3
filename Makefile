@@ -6,7 +6,7 @@
 #    By: vaperron <vaperron@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/03 10:50:15 by lnoval-j          #+#    #+#              #
-#    Updated: 2026/12/04 09:56:23 by lnoval-j         ###   ########.fr        #
+#    Updated: 2026/12/07 17:19:46 by lnoval-j         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -20,7 +20,8 @@ SRCS	= main.c \
 		  single_arg_check.c \
 		  parser.c \
 		  del.c \
-		  test.c
+		  test.c \
+		  stack.c
 
 OBJS	= $(SRCS:.c=.o)
 
