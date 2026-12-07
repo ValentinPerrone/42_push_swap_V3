@@ -6,7 +6,7 @@
 /*   By: vaperron <vaperron@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 10:14:04 by lnoval-j          #+#    #+#             */
-/*   Updated: 2026/12/07 17:51:28 by lnoval-j         ###   ########.fr       */
+/*   Updated: 2026/12/07 19:14:30 by vaperron         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,7 +34,8 @@ int	main(int argc, char **argv)
 	free_split(split_args);
 	if (ok == 0)
 		return (1);
-	print_stack(data.a);
-	free_stack(&data.a);
+	push_swap(head, cfg);
+	ft_lstiter(head, test);
+	ft_lstclear(&head, del);
 	return (0);
 }
