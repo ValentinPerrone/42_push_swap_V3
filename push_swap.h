@@ -6,7 +6,7 @@
 /*   By: vaperron <vaperron@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 10:19:36 by lnoval-j          #+#    #+#             */
-/*   Updated: 2026/12/08 12:52:33 by lnoval-j         ###   ########.fr       */
+/*   Updated: 2026/12/08 15:30:38 by lnoval-j         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -83,5 +83,8 @@ void	push(t_node **from, t_node **to);
 void	rotate(t_node **stack);
 void	reverse_rotate(t_node **stack);
 void	free_split(char **split);
+void	ss(t_data *data);
+void	pa(t_data *data);
+void	pb(t_data *data);
 
 #endif
