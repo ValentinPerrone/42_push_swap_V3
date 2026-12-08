@@ -6,7 +6,7 @@
 /*   By: vaperron <vaperron@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 10:19:36 by lnoval-j          #+#    #+#             */
-/*   Updated: 2026/12/08 12:01:57 by lnoval-j         ###   ########.fr       */
+/*   Updated: 2026/12/08 12:52:33 by lnoval-j         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -72,17 +72,16 @@ int		invalid_split(char **split_args, char **argv, int i);
 int		push_swap(t_list *head, t_config cfg);
 char	**single_arg_check(char *arg);
 int		parser(char **argv, int i, t_data *data);
-void	free_split(char **split);
-int		invalid_split(char **split_args, char **argv, int i);
 t_node	*new_node(int value);
 void	free_stack(t_node **stack);
 void	assign_index(t_node *stack, int *ints, int size);
 void	print_stack(t_node *stack);
 void	swap(t_node **stack);
-void	swap(t_node **stack);
 void	sa(t_data *data);
-void    push(t_node **from, t_node **to);
+void	sb(t_data *data);
+void	push(t_node **from, t_node **to);
 void	rotate(t_node **stack);
 void	reverse_rotate(t_node **stack);
+void	free_split(char **split);
 
 #endif

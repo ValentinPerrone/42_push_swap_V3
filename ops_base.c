@@ -6,7 +6,7 @@
 /*   By: lnoval-j <lnoval-j@student.42barcelona.co  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 10:36:44 by lnoval-j          #+#    #+#             */
-/*   Updated: 2026/12/08 12:11:18 by lnoval-j         ###   ########.fr       */
+/*   Updated: 2026/12/08 12:52:57 by lnoval-j         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,15 +33,15 @@ void	push(t_node **from, t_node **to)
 	if (!*from)
 		return ;
 	tmp = *from;
-	*from = *(from->next);
-	tmp->next = to;
+	*from = (*from)->next;
+	tmp->next = *to;
 	*to = tmp;
 }
 
 void	rotate(t_node **stack)
 {
-	t_node  *first;
-	t_node  *last;
+	t_node	*first;
+	t_node	*last;
 
 	if (!*stack || !(*stack)->next)
 		return ;
@@ -56,8 +56,8 @@ void	rotate(t_node **stack)
 
 void	reverse_rotate(t_node **stack)
 {
-	t_node  *prev;
-	t_node  *last;
+	t_node	*prev;
+	t_node	*last;
 
 	if (!*stack || !(*stack)->next)
 		return ;
