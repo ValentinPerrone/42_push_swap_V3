@@ -6,7 +6,7 @@
 /*   By: vaperron <vaperron@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 10:19:36 by lnoval-j          #+#    #+#             */
-/*   Updated: 2026/12/08 18:08:56 by lnoval-j         ###   ########.fr       */
+/*   Updated: 2026/12/08 18:39:14 by lnoval-j         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -92,5 +92,6 @@ void	rr(t_data *data);
 void	rra(t_data *data);
 void	rrb(t_data *data);
 void	rrr(t_data *data);
+double	compute_disorder(t_node *stack);
 
 #endif
