@@ -6,7 +6,7 @@
 #    By: vaperron <vaperron@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/03 10:50:15 by lnoval-j          #+#    #+#              #
-#    Updated: 2026/12/08 11:14:13 by lnoval-j         ###   ########.fr        #
+#    Updated: 2026/12/08 18:13:02 by lnoval-j         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -23,7 +23,9 @@ SRCS	= main.c \
 		  test.c \
 		  stack.c \
 		  ops_base.c \
-		  ops_swap_push.c
+		  ops_swap_push.c \
+		  ops_rotate.c \
+		  ops_rev_rotate.c
 
 OBJS	= $(SRCS:.c=.o)
 
