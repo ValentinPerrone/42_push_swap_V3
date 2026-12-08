@@ -6,7 +6,7 @@
 /*   By: vaperron <vaperron@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 10:19:36 by lnoval-j          #+#    #+#             */
-/*   Updated: 2026/12/07 19:15:21 by vaperron         ###   ########.fr       */
+/*   Updated: 2026/12/08 12:01:57 by lnoval-j         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -78,5 +78,11 @@ t_node	*new_node(int value);
 void	free_stack(t_node **stack);
 void	assign_index(t_node *stack, int *ints, int size);
 void	print_stack(t_node *stack);
+void	swap(t_node **stack);
+void	swap(t_node **stack);
+void	sa(t_data *data);
+void    push(t_node **from, t_node **to);
+void	rotate(t_node **stack);
+void	reverse_rotate(t_node **stack);
 
 #endif
