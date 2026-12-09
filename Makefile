@@ -6,7 +6,7 @@
 #    By: vaperron <vaperron@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/03 10:50:15 by lnoval-j          #+#    #+#              #
-#    Updated: 2026/12/08 18:38:50 by lnoval-j         ###   ########.fr        #
+#    Updated: 2026/12/09 10:08:40 by lnoval-j         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -26,7 +26,8 @@ SRCS	= main.c \
 		  ops_swap_push.c \
 		  ops_rotate.c \
 		  ops_rev_rotate.c \
-		   disorder.c
+		  disorder.c \
+		  radix.c
 
 OBJS	= $(SRCS:.c=.o)
 
