@@ -6,7 +6,7 @@
 /*   By: vaperron <vaperron@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 10:19:36 by lnoval-j          #+#    #+#             */
-/*   Updated: 2026/12/09 10:52:47 by lnoval-j         ###   ########.fr       */
+/*   Updated: 2026/12/09 11:53:27 by lnoval-j         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -97,5 +97,10 @@ int		is_sorted(t_node *stack);
 int		count_bits(int nbr);
 void	radix_pass(t_data *data, int bit);
 void	radix_sort(t_data *data);
+int		ft_isqrt(int n);
+int		get_max_pos(t_node *stack);
+void	push_chunks(t_data *data);
+void	push_back_max(t_data *data);
+void	chunk_sort(t_data *data);
 
 #endif
