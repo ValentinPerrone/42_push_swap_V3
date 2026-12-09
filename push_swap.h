@@ -6,7 +6,7 @@
 /*   By: vaperron <vaperron@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 10:19:36 by lnoval-j          #+#    #+#             */
-/*   Updated: 2026/12/09 11:53:27 by lnoval-j         ###   ########.fr       */
+/*   Updated: 2026/12/09 12:47:02 by lnoval-j         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -102,5 +102,10 @@ int		get_max_pos(t_node *stack);
 void	push_chunks(t_data *data);
 void	push_back_max(t_data *data);
 void	chunk_sort(t_data *data);
+void	print_disorder(double disorder);
+void	print_op(char *name, int count);
+int		total_ops(t_data *data);
+void	print_ops(t_data *data);
+void	print_bench(t_data *data, double disorder, char *strategy);
 
 #endif
