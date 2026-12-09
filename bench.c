@@ -6,7 +6,7 @@
 /*   By: lnoval-j <lnoval-j@student.42barcelona.co  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/09 12:18:41 by lnoval-j          #+#    #+#             */
-/*   Updated: 2026/12/09 12:45:57 by lnoval-j         ###   ########.fr       */
+/*   Updated: 2026/12/09 12:57:16 by lnoval-j         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -43,7 +43,7 @@ int	total_ops(t_data *data)
 	i = 0;
 	while (i < 11)
 	{
-		total = total + data->ops[i]
+		total = total + data->ops[i];
 		i++;
 	}
 	return (total);
@@ -61,8 +61,8 @@ void	print_ops(t_data *data)
 	print_op("ra", data->ops[OP_RA]);
 	print_op("rb", data->ops[OP_RB]);
 	print_op("rr", data->ops[OP_RR]);
-	print_op("rrb", data->ops[OP_RRB]);
 	print_op("rra", data->ops[OP_RRA]);
+	print_op("rrb", data->ops[OP_RRB]);
 	print_op("rrr", data->ops[OP_RRR]);
 	ft_putstr_fd("\n", 2);
 }
