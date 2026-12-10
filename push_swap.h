@@ -6,7 +6,7 @@
 /*   By: vaperron <vaperron@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 10:19:36 by lnoval-j          #+#    #+#             */
-/*   Updated: 2026/12/09 12:47:02 by lnoval-j         ###   ########.fr       */
+/*   Updated: 2026/12/10 10:10:44 by lnoval-j         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -42,6 +42,8 @@ typedef struct s_node
 
 typedef struct s_data
 {
+	double	disorder;
+	char	*strategy;
 	t_node	*a;
 	t_node	*b;
 	int		size_a;
@@ -106,6 +108,6 @@ void	print_disorder(double disorder);
 void	print_op(char *name, int count);
 int		total_ops(t_data *data);
 void	print_ops(t_data *data);
-void	print_bench(t_data *data, double disorder, char *strategy);
+void	print_bench(t_data *data);
 
 #endif
