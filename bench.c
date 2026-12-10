@@ -6,7 +6,7 @@
 /*   By: lnoval-j <lnoval-j@student.42barcelona.co  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/09 12:18:41 by lnoval-j          #+#    #+#             */
-/*   Updated: 2026/12/10 10:10:31 by lnoval-j         ###   ########.fr       */
+/*   Updated: 2026/12/10 10:21:53 by lnoval-j         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -74,7 +74,7 @@ void	print_bench(t_data *data)
 	ft_putstr_fd(data->strategy, 2);
 	ft_putstr_fd("\n", 2);
 	ft_putstr_fd("[bench] total_ops: ", 2);
-	ft_putnbr_fd(total_ops(data->data), 2);
+	ft_putnbr_fd(total_ops(data), 2);
 	ft_putstr_fd("\n", 2);
-	print_ops(data->data);
+	print_ops(data);
 }
