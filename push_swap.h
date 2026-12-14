@@ -6,7 +6,7 @@
 /*   By: vaperron <vaperron@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 10:19:36 by lnoval-j          #+#    #+#             */
-/*   Updated: 2026/12/14 11:40:45 by lnoval-j         ###   ########.fr       */
+/*   Updated: 2026/12/14 12:31:57 by lnoval-j         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,7 +24,8 @@ typedef enum e_strategy
 	ADAPTIVE,
 	SIMPLE,
 	MEDIUM,
-	COMPLEX
+	COMPLEX,
+	LOW
 }	t_strategy;
 
 typedef struct s_config
@@ -77,6 +78,8 @@ int		has_duplicates(int *nums, int size);
 int		get_max_pos(t_node *stack);
 int		is_valid_number(char *str);
 int		is_sorted(t_node *stack);
+int		is_rotated_sorted(t_node *stack);
+int		get_min_pos(t_node *stack);
 int		total_ops(t_data *data);
 int		count_bits(int nbr);
 int		ft_isqrt(int n);
@@ -101,6 +104,8 @@ void	print_ops(t_data *data);
 void	rotate(t_node **stack);
 void	swap(t_node **stack);
 void	simple(t_data *data);
+void	rotate_to_min(t_data *data);
+void	low_disorder_sort(t_data *data);
 void	rra(t_data *data);
 void	rrb(t_data *data);
 void	rrr(t_data *data);

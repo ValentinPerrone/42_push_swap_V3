@@ -32,7 +32,8 @@ SRCS	= main.c \
 		  bench.c \
 		  push_swap.c \
 		  simple.c \
-		  big_O.c
+		  big_O.c \
+		  low_disorder.c
 
 OBJS	= $(SRCS:.c=.o)
 

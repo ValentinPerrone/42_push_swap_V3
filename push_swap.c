@@ -6,7 +6,7 @@
 /*   By: vaperron <vaperron@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 16:38:31 by vaperron          #+#    #+#             */
-/*   Updated: 2026/12/14 11:48:43 by lnoval-j         ###   ########.fr       */
+/*   Updated: 2026/12/14 12:29:48 by lnoval-j         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,7 +32,7 @@ static char	*strategy_setter(t_config cfg)
 static int	choose_strategy(double disorder)
 {
 	if (disorder < 0.2)
-		return (SIMPLE);
+		return (LOW);
 	if (disorder < 0.5)
 		return (MEDIUM);
 	return (COMPLEX);
@@ -54,6 +54,8 @@ int	push_swap(t_data *data, t_config cfg)
 		chunk_sort(data);
 	else if (strategy == COMPLEX)
 		radix_sort(data);
+	else if (strategy == LOW)
+		low_disorder_sort(data);
 	else
 		return (1);
 	if (cfg.bench == 1)
