@@ -13,9 +13,9 @@
 char *big_O(double disorder)
 {
 	if(disorder < 0.20)
-		return(" / O(n^2)    ");
+		return(" / O(n^2)");
 	else if(disorder > 0.20 && disorder < 0.50)
 		return(" / O(n log n)");
 	else
-		return(" / O(n√n)    ");
+		return(" / O(n√n)");
 }

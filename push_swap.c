@@ -14,13 +14,13 @@
 
 static char *strategy_setter(t_config cfg)
 {
-	if(cfg.strategy = ADAPTIVE)
+	if(cfg.strategy == ADAPTIVE)
 		return("Adaptive");
-	else if(cfg.strategy = SIMPLE)
+	else if(cfg.strategy == SIMPLE)
 		return("Simple");
-	else if(cfg.strategy = MEDIUM)
+	else if(cfg.strategy == MEDIUM)
 		return("Medium");
-	else if(cfg.strategy = COMPLEX)
+	else if(cfg.strategy == COMPLEX)
 		return("Complex");
 	else 
 	{
