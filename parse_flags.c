@@ -6,7 +6,7 @@
 /*   By: vaperron <vaperron@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 10:21:28 by lnoval-j          #+#    #+#             */
-/*   Updated: 2026/12/14 06:38:29 by vaperron         ###   ########.fr       */
+/*   Updated: 2026/12/14 11:59:35 by lnoval-j         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -43,13 +43,10 @@ int	parse_flags(int argc, char **argv, t_config *cfg)
 		cfg_setter(argv, cfg, i);
 		i++;
 	}
-	if (argv[1] && argv[2])
+	if (i > 3 || (i == 3 && ft_strncmp(argv[1], argv[2], 11) == 0))
 	{
-		if (i > 3 || ft_strncmp(argv[1], argv[2], ft_strlen(argv[1])) == 0)
-		{
-			write(2, "Error\n", 6);
-			exit(1);
-		}
+		write(2, "Error\n", 6);
+		exit(1);
 	}
 	return (i);
 }

@@ -6,7 +6,7 @@
 /*   By: vaperron <vaperron@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 10:14:04 by lnoval-j          #+#    #+#             */
-/*   Updated: 2026/12/14 11:41:40 by lnoval-j         ###   ########.fr       */
+/*   Updated: 2026/12/14 12:05:16 by lnoval-j         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,7 @@ static t_data	*data_setter(void)
 
 	data = malloc(sizeof(t_data));
 	if (!data)
-		return (NULL);
+		exit(1);
 	data->disorder = 0.0;
 	data->strategy = NULL;
 	data->complexity = NULL;
@@ -40,20 +40,20 @@ int	main(int argc, char **argv)
 
 	if (argc < 2)
 		return (0);
-	data = data_setter();
 	i = parse_flags(argc, argv, &cfg);
+	data = data_setter();
 	split_args = single_arg_check(argv[i]);
 	if (split_args != NULL && invalid_split(split_args, argv, i))
-		return (1);
+		return (free(data), 1);
 	if (split_args == NULL)
 		ok = parser(argv, i, data);
 	else
 		ok = parser(split_args, 0, data);
 	free_split(split_args);
 	if (ok == 0)
-		return (1);
+		return (free(data), 1);
 	push_swap(data, cfg);
-	print_stack(data->a);
 	free_stack(&data->a);
+	free(data);
 	return (0);
 }
