@@ -6,7 +6,7 @@
 /*   By: vaperron <vaperron@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 10:19:36 by lnoval-j          #+#    #+#             */
-/*   Updated: 2026/12/10 10:10:44 by lnoval-j         ###   ########.fr       */
+/*   Updated: 2026/12/14 06:38:33 by vaperron         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -66,48 +66,50 @@ typedef enum e_op
 	OP_RRR
 }	t_op;
 
-int		parse_flags(int argc, char **argv, t_config *cfg);
-int		is_valid_number(char *str);
-int		str_to_int(char *str, int *out, int j);
-int		has_duplicates(int *nums, int size);
+double	compute_disorder(t_node *stack);
 int		invalid_split(char **split_args, char **argv, int i);
-int		push_swap(t_list *head, t_config cfg);
-char	**single_arg_check(char *arg);
+int		parse_flags(int argc, char **argv, t_config *cfg);
 int		parser(char **argv, int i, t_data *data);
+int		str_to_int(char *str, int *out, int j);
+int		push_swap(t_data *data, t_config cfg);
+int		has_duplicates(int *nums, int size);
+int		get_max_pos(t_node *stack);
+int		is_valid_number(char *str);
+int		is_sorted(t_node *stack);
+int		total_ops(t_data *data);
+int		count_bits(int nbr);
+int		ft_isqrt(int n);
+char	**single_arg_check(char *arg);
+char	*big_O(double disorder);
 t_node	*new_node(int value);
-void	free_stack(t_node **stack);
 void	assign_index(t_node *stack, int *ints, int size);
+void	print_bench(t_data *data, t_config cfg);
+void	radix_pass(t_data *data, int bit);
+void	push(t_node **from, t_node **to);
+void	print_disorder(double disorder);
+void	print_op(char *name, int count);
+void	reverse_rotate(t_node **stack);
+void	push_back_max(t_data *data);
+void	free_stack(t_node **stack);
 void	print_stack(t_node *stack);
+void	push_chunks(t_data *data);
+void	free_split(char **split);
+void	radix_sort(t_data *data);
+void	chunk_sort(t_data *data);
+void	print_ops(t_data *data);
+void	rotate(t_node **stack);
 void	swap(t_node **stack);
+void 	simple(t_data *data);
+void	rra(t_data *data);
+void	rrb(t_data *data);
+void	rrr(t_data *data);
 void	sa(t_data *data);
 void	sb(t_data *data);
-void	push(t_node **from, t_node **to);
-void	rotate(t_node **stack);
-void	reverse_rotate(t_node **stack);
-void	free_split(char **split);
 void	ss(t_data *data);
 void	pa(t_data *data);
 void	pb(t_data *data);
 void	ra(t_data *data);
 void	rb(t_data *data);
 void	rr(t_data *data);
-void	rra(t_data *data);
-void	rrb(t_data *data);
-void	rrr(t_data *data);
-double	compute_disorder(t_node *stack);
-int		is_sorted(t_node *stack);
-int		count_bits(int nbr);
-void	radix_pass(t_data *data, int bit);
-void	radix_sort(t_data *data);
-int		ft_isqrt(int n);
-int		get_max_pos(t_node *stack);
-void	push_chunks(t_data *data);
-void	push_back_max(t_data *data);
-void	chunk_sort(t_data *data);
-void	print_disorder(double disorder);
-void	print_op(char *name, int count);
-int		total_ops(t_data *data);
-void	print_ops(t_data *data);
-void	print_bench(t_data *data);
 
 #endif
