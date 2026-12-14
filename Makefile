@@ -6,7 +6,7 @@
 #    By: vaperron <vaperron@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/03 10:50:15 by lnoval-j          #+#    #+#              #
-#    Updated: 2026/12/10 09:57:10 by lnoval-j         ###   ########.fr        #
+#    Updated: 2026/12/14 12:44:35 by lnoval-j         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -20,7 +20,6 @@ SRCS	= main.c \
 		  single_arg_check.c \
 		  parser.c \
 		  del.c \
-		  test.c \
 		  stack.c \
 		  ops_base.c \
 		  ops_swap_push.c \

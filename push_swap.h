@@ -6,7 +6,7 @@
 /*   By: vaperron <vaperron@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 10:19:36 by lnoval-j          #+#    #+#             */
-/*   Updated: 2026/12/14 12:31:57 by lnoval-j         ###   ########.fr       */
+/*   Updated: 2026/12/14 12:45:13 by lnoval-j         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,6 @@
 # include <unistd.h>
 # include <stdlib.h>
 # include <limits.h>
-# include <stdio.h>
 # include "libft/libft.h"
 
 typedef enum e_strategy
@@ -94,7 +93,6 @@ void	print_op(char *name, int count);
 void	reverse_rotate(t_node **stack);
 void	push_back_max(t_data *data);
 void	free_stack(t_node **stack);
-void	print_stack(t_node *stack);
 void	print_bench(t_data *data);
 void	push_chunks(t_data *data);
 void	free_split(char **split);

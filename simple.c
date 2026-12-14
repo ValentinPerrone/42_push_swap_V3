@@ -6,7 +6,7 @@
 /*   By: vaperron <vaperron@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 19:24:28 by vaperron          #+#    #+#             */
-/*   Updated: 2026/12/14 06:38:37 by vaperron         ###   ########.fr       */
+/*   Updated: 2026/12/14 12:47:02 by lnoval-j         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,6 +17,8 @@ void	simple(t_data *data)
 	int	data_siz;
 	int	i[2];
 
+	if (is_sorted(data->a) == 1)
+		return ;
 	data_siz = data->size_a;
 	i[0] = 0;
 	i[1] = 0;
