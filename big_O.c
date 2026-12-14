@@ -6,16 +6,18 @@
 /*   By: vaperron <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/14 11:04:48 by vaperron          #+#    #+#             */
-/*   Updated: 2026/12/14 11:04:52 by vaperron         ###   ########.fr       */
+/*   Updated: 2026/12/14 11:46:21 by lnoval-j         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-char *big_O(double disorder)
+#include "push_swap.h"
+
+char	*big_o(int strategy)
 {
-	if(disorder < 0.20)
-		return(" / O(n^2)");
-	else if(disorder > 0.20 && disorder < 0.50)
-		return(" / O(n log n)");
+	if (strategy == SIMPLE)
+		return (" / O(n^2)");
+	else if (strategy == MEDIUM)
+		return (" / O(n√n)");
 	else
-		return(" / O(n√n)");
+		return (" / O(n log n)");
 }

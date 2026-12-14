@@ -12,10 +12,10 @@
 
 #include "push_swap.h"
 
-void simple(t_data *data)
+void	simple(t_data *data)
 {
-	int data_siz;
-	int i[2];
+	int	data_siz;
+	int	i[2];
 
 	data_siz = data->size_a;
 	i[0] = 0;
@@ -24,12 +24,12 @@ void simple(t_data *data)
 	{
 		while (i[1] < data_siz && data->a->next != NULL)
 		{
-			if(data->a->value > data->a->next->value)
+			if (data->a->value > data->a->next->value)
 				sa(data);
 			pb(data);
 			i[1]++;
 		}
-		while(data->b != NULL)
+		while (data->b != NULL)
 		{
 			pa(data);
 		}

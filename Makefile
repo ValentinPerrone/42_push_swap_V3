@@ -29,7 +29,10 @@ SRCS	= main.c \
 		  disorder.c \
 		  radix.c \
 		  chunk_sort.c \
-		  bench.c
+		  bench.c \
+		  push_swap.c \
+		  simple.c \
+		  big_O.c
 
 OBJS	= $(SRCS:.c=.o)
 

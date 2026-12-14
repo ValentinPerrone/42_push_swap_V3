@@ -6,7 +6,7 @@
 /*   By: vaperron <vaperron@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 10:19:36 by lnoval-j          #+#    #+#             */
-/*   Updated: 2026/12/14 06:38:33 by vaperron         ###   ########.fr       */
+/*   Updated: 2026/12/14 11:40:45 by lnoval-j         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -44,6 +44,7 @@ typedef struct s_data
 {
 	double	disorder;
 	char	*strategy;
+	char	*complexity;
 	t_node	*a;
 	t_node	*b;
 	int		size_a;
@@ -80,7 +81,7 @@ int		total_ops(t_data *data);
 int		count_bits(int nbr);
 int		ft_isqrt(int n);
 char	**single_arg_check(char *arg);
-char	*big_O(double disorder);
+char	*big_o(int strategy);
 t_node	*new_node(int value);
 void	assign_index(t_node *stack, int *ints, int size);
 void	radix_pass(t_data *data, int bit);
@@ -99,7 +100,7 @@ void	chunk_sort(t_data *data);
 void	print_ops(t_data *data);
 void	rotate(t_node **stack);
 void	swap(t_node **stack);
-void 	simple(t_data *data);
+void	simple(t_data *data);
 void	rra(t_data *data);
 void	rrb(t_data *data);
 void	rrr(t_data *data);

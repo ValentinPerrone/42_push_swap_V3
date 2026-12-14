@@ -12,24 +12,25 @@
 
 #include "push_swap.h"
 
-static void cfg_setter(char **argv, t_config *cfg, int i)
+static void	cfg_setter(char **argv, t_config *cfg, int i)
 {
 	if (ft_strncmp(argv[i], "--simple", 9) == 0)
-			cfg->strategy = SIMPLE;
-		else if (ft_strncmp(argv[i], "--medium", 9) == 0)
-			cfg->strategy = MEDIUM;
-		else if (ft_strncmp(argv[i], "--complex", 10) == 0)
-			cfg->strategy = COMPLEX;
-		else if (ft_strncmp(argv[i], "--adaptive", 11) == 0)
-			cfg->strategy = ADAPTIVE;
-		else if (ft_strncmp(argv[i], "--bench", 8) == 0)
-			cfg->bench = 1;
-		else
-		{
-			write(2, "Error\n", 6);
-			exit(1);
-		}
+		cfg->strategy = SIMPLE;
+	else if (ft_strncmp(argv[i], "--medium", 9) == 0)
+		cfg->strategy = MEDIUM;
+	else if (ft_strncmp(argv[i], "--complex", 10) == 0)
+		cfg->strategy = COMPLEX;
+	else if (ft_strncmp(argv[i], "--adaptive", 11) == 0)
+		cfg->strategy = ADAPTIVE;
+	else if (ft_strncmp(argv[i], "--bench", 8) == 0)
+		cfg->bench = 1;
+	else
+	{
+		write(2, "Error\n", 6);
+		exit(1);
+	}
 }
+
 int	parse_flags(int argc, char **argv, t_config *cfg)
 {
 	int	i;

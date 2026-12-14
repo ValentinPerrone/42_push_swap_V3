@@ -6,28 +6,29 @@
 /*   By: vaperron <vaperron@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 10:14:04 by lnoval-j          #+#    #+#             */
-/*   Updated: 2026/12/14 06:38:22 by vaperron         ###   ########.fr       */
+/*   Updated: 2026/12/14 11:41:40 by lnoval-j         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-static t_data *data_setter(void)
+static t_data	*data_setter(void)
 {
-	t_data *data;
+	t_data	*data;
 
 	data = malloc(sizeof(t_data));
 	if (!data)
 		return (NULL);
 	data->disorder = 0.0;
-	data->strategy = ADAPTIVE;
-	data->a = NULL; 
+	data->strategy = NULL;
+	data->complexity = NULL;
+	data->a = NULL;
 	data->b = NULL;
 	data->size_a = 0;
 	data->size_b = 0;
 	ft_bzero(data->ops, sizeof(data->ops));
 	return (data);
-}	
+}
 
 int	main(int argc, char **argv)
 {

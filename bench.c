@@ -6,7 +6,7 @@
 /*   By: vaperron <vaperron@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/09 12:18:41 by lnoval-j          #+#    #+#             */
-/*   Updated: 2026/12/14 06:15:43 by vaperron         ###   ########.fr       */
+/*   Updated: 2026/12/14 11:45:42 by lnoval-j         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -72,7 +72,7 @@ void	print_bench(t_data *data)
 	print_disorder(data->disorder);
 	ft_putstr_fd("[bench] strategy: ", 2);
 	ft_putstr_fd(data->strategy, 2);
-	ft_putstr_fd(big_O(data->disorder), 2);
+	ft_putstr_fd(data->complexity, 2);
 	ft_putstr_fd("\n", 2);
 	ft_putstr_fd("[bench] total_ops: ", 2);
 	ft_putnbr_fd(total_ops(data), 2);
